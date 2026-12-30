@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Plugin overview",
+    "description": "Use it under Plugins → Overview: lists every plugin in the current profile, grouped by source into External (installed from npm, Git or an archive), Bundled with dsh (shipped by the DSH installation or desktop runtime) and User-built (linked from a local directory). Each row shows whether it is compatible with the running DSH version (checked with the engines.dsh / DSH peerDependencies rules, including exact-version exemptions); choose Check for updates to query every registry-installed plugin at once, or click a single row's badge. The plugin only reads information: it does not install, remove or reconfigure anything; open Details to update on the Installed page."
+  }
+}
